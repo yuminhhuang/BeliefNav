@@ -1,0 +1,23 @@
+{
+  "status": "passed",
+  "comparison": "exact equality (zero tolerance)",
+  "variants": [
+    {
+      "algorithm": "potential_best_process_visual_r2",
+      "decisions": 3
+    },
+    {
+      "algorithm": "pure_t_v4_stage_free_r_v45",
+      "decisions": 3
+    },
+    {
+      "algorithm": "potential_best_fork_visual_r3",
+      "decisions": 3
+    },
+    {
+      "algorithm": "qj_auto_r3_gmm_v3_fork_b",
+      "decisions": 3
+    }
+  ],
+  "scope": "Full orchestration of four independent ablations versus current original source, using frozen or deterministic model-response fixtures at the I/O boundary. No fresh API trajectory claim."
+}

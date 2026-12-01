@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "decisions": 2,
+  "comparison": "exact equality",
+  "scope": "Final stage/camera request text, causal state and contact-sheet bytes; frozen response transport."
+}

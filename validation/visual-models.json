@@ -1,0 +1,26 @@
+{
+  "status": "passed",
+  "comparison": "exact equality except runtime and GPU memory counters",
+  "family": "visual",
+  "scope": "Fresh inference through original and extracted worker methods on shared public weights; no paid API calls.",
+  "roles": [
+    {
+      "role": "camera",
+      "status": "passed",
+      "input_tokens": 940,
+      "output_tokens": 0
+    },
+    {
+      "role": "score",
+      "status": "passed",
+      "input_tokens": null,
+      "output_tokens": null
+    },
+    {
+      "role": "stage",
+      "status": "passed",
+      "input_tokens": 447,
+      "output_tokens": 0
+    }
+  ]
+}

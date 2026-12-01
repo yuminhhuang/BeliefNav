@@ -1,0 +1,55 @@
+{
+  "status": "passed",
+  "scope": "Anonymous project directory; all executable files and runtime configuration remain byte-identical to the source project.",
+  "source_files": 132,
+  "byte_identical_files": 129,
+  "changed_files": {
+    ".gitignore": "Limit the model-weight exclusion to the root directory so navigation model source remains included.",
+    "LICENSE": "Project copyright attribution uses Anonymous contributors.",
+    "validation/REPORT.md": "Example reference-project path uses a neutral name."
+  },
+  "checks": {
+    "source_unchanged": true,
+    "all_executable_code_and_runtime_assets_byte_identical": true,
+    "python_39_syntax_files": 97,
+    "ruff": "passed",
+    "javascript_syntax": "passed",
+    "shell_syntax": "passed",
+    "session_lifecycle": [
+      "fresh run",
+      "single step",
+      "preview without movement",
+      "rewind committed prefix",
+      "continuous completion",
+      "pause after atomic movement"
+    ],
+    "project_personal_identifier_scan": "passed",
+    "complete_source_file_coverage": true,
+    "navigation_source_modules_imported": 10,
+    "inference_module_import": "passed",
+    "navigation_configuration_load": "passed",
+    "root_weights_ignored_and_navigation_source_included": "passed"
+  },
+  "excluded": [
+    "local environment files",
+    "downloaded data and weights",
+    "dependencies and virtual environments",
+    "runtime caches and histories",
+    "source Git metadata"
+  ],
+  "preserved": [
+    "third-party copyright notices",
+    "public upstream URLs",
+    "fixed model revisions",
+    "algorithm parameters",
+    "prompts",
+    "website and CLI behavior"
+  ],
+  "git_metadata": {
+    "history_present": false,
+    "author_configuration_present": false,
+    "remote_configuration_present": false,
+    "source_archive_contains_git": false
+  },
+  "verification_limits": "No new GPU inference or external API requests; complete source-file coverage, byte equality, syntax, navigation imports, configuration loading and packaging rules were checked. The unchanged session lifecycle test passed previously."
+}

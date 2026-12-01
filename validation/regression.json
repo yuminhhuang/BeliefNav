@@ -1,0 +1,22 @@
+{
+  "status": "passed",
+  "comparison": "exact equality (zero tolerance)",
+  "episodes": [
+    "7",
+    "13",
+    "247"
+  ],
+  "counts": {
+    "decisions": 12,
+    "variant_decisions": 60,
+    "projections": 30,
+    "reassessments": 140,
+    "local_states": 60,
+    "contrasts": 4,
+    "dynamic_states": 12,
+    "prompts": 176,
+    "selections": 60
+  },
+  "scope": "Frozen causal observations and model responses; five numerical pipelines, prompts, review gates, local posterior sampling, dynamic joint states and selected actions.",
+  "fresh_model_inference": false
+}

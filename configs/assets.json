@@ -1,0 +1,22 @@
+{
+  "extra_files/data/ddppo-models/gibson-2plus-resnet50.pth": {
+    "size": 49853716,
+    "crc32": 2158773382
+  },
+  "extra_files/data/wp_pred/check_cwp_bestdist_hfov90": {
+    "size": 201954133,
+    "crc32": 1065098774
+  },
+  "extra_files/data/datasets/R2R_VLNCE_v1-3_preprocessed_xlmr/val_unseen/val_unseen.json.gz": {
+    "size": 292302,
+    "crc32": 207680329
+  },
+  "extra_files/data/logs/checkpoints/release_r2r_grpo/store/ckpt.iter270.pth": {
+    "size": 1874802927,
+    "crc32": 676741396
+  },
+  "extra_files/pretrained/r2r_rxr_ce/mlm.sap_habitat_depth/store2/model_step_367500.pt": {
+    "size": 2264172675,
+    "crc32": 656658178
+  }
+}

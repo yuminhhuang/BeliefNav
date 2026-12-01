@@ -1,0 +1,66 @@
+BASE_TASK_CONFIG_PATH: configs/simulator.yaml
+SIMULATOR_GPU_IDS:
+- 0
+TORCH_GPU_ID: 0
+TORCH_GPU_IDS:
+- 0
+ENV_NAME: R1Env
+GPU_NUMBERS: 1
+NUM_ENVIRONMENTS: 1
+MODEL:
+  task_type: r2r
+  policy_name: R1Policy
+  NUM_ANGLES: 12
+  pretrained_path: pretrained/r2r_rxr_ce/mlm.sap_habitat_depth/store2/model_step_367500.pt
+  fix_lang_embedding: false
+  fix_pano_embedding: false
+  use_depth_embedding: true
+  use_sprels: true
+  merge_ghost: true
+  consume_ghost: true
+  spatial_output: false
+  RGB_ENCODER:
+    output_size: 512
+  DEPTH_ENCODER:
+    output_size: 256
+    cnn_type: VlnResnetDepthEncoder
+    backbone: resnet50
+    ddppo_checkpoint: data/ddppo-models/gibson-2plus-resnet50.pth
+  VISUAL_DIM:
+    vis_hidden: 768
+    directional: 128
+  INSTRUCTION_ENCODER:
+    bidirectional: true
+IL:
+  max_traj_len: 15
+  max_text_len: 150
+  loc_noise: 0.5
+  waypoint_aug: false
+  ghost_aug: 0.0
+  back_algo: control
+  tryout: false
+  ckpt_to_load: data/logs/checkpoints/release_r2r_grpo/store/ckpt.iter270.pth
+  batch_size: 1
+VIDEO_OPTION: []
+VIDEO_DIR: ''
+RL:
+  POLICY:
+    OBS_TRANSFORMS:
+      ENABLED_TRANSFORMS:
+      - CenterCropperPerSensor
+      CENTER_CROPPER_PER_SENSOR:
+        SENSOR_CROPS:
+        - - rgb
+          - - 224
+            - 224
+        - - depth
+          - - 256
+            - 256
+      RESIZER_PER_SENSOR:
+        SIZES:
+        - - rgb
+          - - 224
+            - 298
+        - - depth
+          - - 256
+            - 341

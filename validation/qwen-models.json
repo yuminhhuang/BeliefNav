@@ -1,0 +1,20 @@
+{
+  "status": "passed",
+  "comparison": "exact equality except runtime and GPU memory counters",
+  "family": "qwen",
+  "scope": "Fresh inference through original and extracted worker methods on shared public weights; no paid API calls.",
+  "roles": [
+    {
+      "role": "caption",
+      "status": "passed",
+      "input_tokens": 296,
+      "output_tokens": 98
+    },
+    {
+      "role": "summary",
+      "status": "passed",
+      "input_tokens": 150,
+      "output_tokens": 43
+    }
+  ]
+}

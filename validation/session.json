@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "checks": [
+    "fresh run",
+    "single step",
+    "preview without movement",
+    "rewind committed prefix",
+    "continuous completion",
+    "pause after atomic movement"
+  ],
+  "scope": "Session state transitions with a deterministic simulator boundary."
+}

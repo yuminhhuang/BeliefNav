@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "comparison": "exact equality except timing/memory counters",
+  "public_revision": "a392eaedfa41adae348f9767b55c0f54b3a13b57",
+  "roles": [
+    "visual-camera",
+    "visual-score",
+    "visual-stage"
+  ],
+  "scope": "Original locally patched VDM outputs versus a clean public VDM checkout with this project processor adapter; same released weights, RGB and questions."
+}

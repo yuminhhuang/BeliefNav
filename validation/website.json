@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "episodes": 1839,
+  "checks": [
+    "all dataset episodes",
+    "no algorithm selectors",
+    "rejected algorithm parameters",
+    "fresh empty run",
+    "fixed final Agent",
+    "export",
+    "path containment",
+    "desktop and mobile render",
+    "no browser runtime errors"
+  ],
+  "scope": "Live HTTP server and Chromium; no paid API or navigation job launched by this browser smoke test."
+}

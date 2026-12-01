@@ -1,0 +1,11 @@
+{
+  "status": "passed",
+  "comparison": "exact equality (zero tolerance)",
+  "episode": "7",
+  "decisions": 2,
+  "cameras": 24,
+  "panoramas": 3,
+  "primitive_actions": 17,
+  "scope": "Fresh GPU inference: tokenization, rendered image bytes, waypoint candidates, global policy probabilities and continuous control at a fixed reference action sequence.",
+  "end_to_end_agent": false
+}

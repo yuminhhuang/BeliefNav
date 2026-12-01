@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+.env
+data/
+/models/
+runs/
+.cache/
+validation/artifacts/
+*.log
+
+.deps/
+.venv-*/
+.env.local
+pretrained/
+.ruff_cache/

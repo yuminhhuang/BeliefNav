@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "comparison": "exact equality (zero tolerance)",
+  "decisions": 13,
+  "model_requests_checked": 48,
+  "single_source_decisions": 3,
+  "native_stop_decisions": 1,
+  "local_contrasts": 4,
+  "scope": "Original current source versus complete final Agent.score. Frozen causal prefixes and stage/camera/fork/R responses; deterministic task-free caption/ray and Choice fixtures at the local-verification I/O boundary. All decisions, prompts, posterior state and selected actions compared; this does not assert fresh API trajectory equivalence."
+}
