@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/3c6bb582-e42a-4214-b27a-05583320de50
+
 # Data preparation
 
 All data and models use public releases; no additional project-specific private data is required. Complete the environment setup below, then download the R2R-CE validation set and navigation models from the repository root:
