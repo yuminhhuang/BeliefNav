@@ -1,3 +1,4 @@
+[BeliefNav: Deferred-Commitment Beliefs with a Structured Decision Model for Recoverable Vision-and-Language Navigation](https://arxiv.org/pdf/2611.38857)
 
 
 https://github.com/user-attachments/assets/3c6bb582-e42a-4214-b27a-05583320de50
